@@ -314,19 +314,19 @@ class FormFiller:
                         return result
 
                     # Fill each field
-                    for field in fields:
-                        value = self._match_field(field)
+                    for form_field in fields:
+                        value = self._match_field(form_field)
                         if value:
-                            success = self._fill_field(page, field, value)
+                            success = self._fill_field(page, form_field, value)
                             if success:
                                 result.fields_filled += 1
-                                result.details.append(f"✓ {field.label}: {value[:20]}...")
+                                result.details.append(f"✓ {form_field.label}: {value[:20]}...")
                             else:
                                 result.fields_skipped += 1
-                                result.details.append(f"✗ {field.label}: fill failed")
+                                result.details.append(f"✗ {form_field.label}: fill failed")
                         else:
                             result.fields_skipped += 1
-                            result.details.append(f"- {field.label}: no match")
+                            result.details.append(f"- {form_field.label}: no match")
 
                     # Screenshot before submit
                     if screenshot:
