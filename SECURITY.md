@@ -27,7 +27,7 @@ Web3 Agent Kit considers security research conducted under this policy as author
 If you find a vulnerability that could expose private keys, drain funds, or compromise wallet security:
 
 1. **Email:** khasbimln@gmail.com
-2. **Twitter DM:** [@itseywacc](https://twitter.com/itseywacc)
+2. **Telegram:** [@ulsreall](https://t.me/ulsreall)
 3. **PGP:** Available on request
 
 ### For Other Security Issues
