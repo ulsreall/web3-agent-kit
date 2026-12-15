@@ -15,7 +15,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![CI](https://github.com/ulsreall/web3-agent-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/ulsreall/web3-agent-kit/actions)
-[![Website](https://img.shields.io/badge/website-live-10b981.svg)](https://web3agentkit.site/)
+[![Website](https://img.shields.io/badge/website-live-10b981.svg)](https://web3agentkit.tech/)
 [![Docs](https://img.shields.io/badge/docs-gh--pages-blue.svg)](https://ulsreall.github.io/web3-agent-kit/)
 [![Release](https://img.shields.io/github/v/release/ulsreall/web3-agent-kit?label=release)](https://github.com/ulsreall/web3-agent-kit/releases)
 [![Coverage](https://codecov.io/gh/ulsreall/web3-agent-kit/branch/master/graph/badge.svg)](https://codecov.io/gh/ulsreall/web3-agent-kit)

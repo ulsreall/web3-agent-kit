@@ -65,7 +65,7 @@ api = [
 ]
 
 [project.urls]
-Homepage = "https://web3agentkit.site/"
+Homepage = "https://web3agentkit.tech/"
 Repository = "https://github.com/ulsreall/web3-agent-kit"
 Issues = "https://github.com/ulsreall/web3-agent-kit/issues"
 Documentation = "https://ulsreall.github.io/web3-agent-kit/"
