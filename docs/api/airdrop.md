@@ -82,7 +82,7 @@ filler = FormFiller(wallet=wallet)
 filler.submit(
     url="https://example.com/whitelist",
     fields={
-        "twitter": "@itseywacc",
+        "twitter": "@your_handle",
         "wallet": wallet.address,
         "email": "user@example.com",
     },
@@ -96,7 +96,7 @@ Automated NFT whitelist grinding on X/Twitter.
 ```python
 from web3_agent_kit.airdrop import WLGrinder
 
-grinder = WLGrinder(x_account="@itseywacc", wallet=wallet)
+grinder = WLGrinder(x_account="@your_handle", wallet=wallet)
 grinder.grind(
     project_url="https://twitter.com/project/status/123",
     actions=["follow", "retweet", "comment"],

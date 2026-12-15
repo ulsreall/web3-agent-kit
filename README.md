@@ -19,7 +19,6 @@
 [![Docs](https://img.shields.io/badge/docs-gh--pages-blue.svg)](https://ulsreall.github.io/web3-agent-kit/)
 [![Release](https://img.shields.io/github/v/release/ulsreall/web3-agent-kit?label=release)](https://github.com/ulsreall/web3-agent-kit/releases)
 [![Coverage](https://codecov.io/gh/ulsreall/web3-agent-kit/branch/master/graph/badge.svg)](https://codecov.io/gh/ulsreall/web3-agent-kit)
-[![Twitter](https://img.shields.io/twitter/follow/itseywacc?style=social)](https://twitter.com/itseywacc)
 
 <p align="center">
   <img src="assets/readme-banner.svg" alt="Web3 Agent Kit: 9 chains, 38 API routes, 92% coverage, and 3,197 tests passing (7 skipped). Write-path readiness varies by module." width="700"/>
@@ -676,5 +675,5 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  Made with ❤️ by <a href="https://twitter.com/itseywacc">@itseywacc</a>
+  Made with ❤️ by <a href="https://t.me/ulsreall">@ulsreall</a>
 </p>
