@@ -143,7 +143,7 @@ web3-agent-kit/
 
 ## Questions?
 
-Feel free to open an issue or reach out on [Twitter](https://twitter.com/itseywacc).
+Feel free to open an issue, or reach out on [Telegram](https://t.me/ulsreall).
 
 ## License
 
